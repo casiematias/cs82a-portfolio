@@ -3,7 +3,13 @@
 CS 82a: Introduction to Data Science at Santa Monica College (Fall 2026)
 Labs and Projects
 
-# Contains
+I am interested in ... looking for an entry level analyst role.
+
+*Tools Used: Pandas, seaborn, Google Colab, Kaggle, Python, scikit-learn, matplotlib, SQL, Jupyter NoteBook,
+
+
+# Contents
+- Final Project: First Portfolio Analysis (Red and White Wine Characteristics)
 - Module 2: Python Foundations
 - Module 3: Data: Types, Storage, and Cleaning
 - Module 4: Statistics That Answer Questions
@@ -12,4 +18,3 @@ Labs and Projects
 - Module 7: Machine Learning: Your First Predictive Models
 - Module 8: Working With AI(Generative AI)
 - Module 9: Cloud Computing, Careers, and Your Portfolio
-- Final Project: First Portfolio Analysis
