@@ -12,3 +12,4 @@ Labs and Projects
 - Module 7: Machine Learning: Your First Predictive Models
 - Module 8: Working With AI(Generative AI)
 - Module 9: Cloud Computing, Careers, and Your Portfolio
+- Final Project: First Portfolio Analysis
