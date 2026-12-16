@@ -3,7 +3,7 @@
 CS 82a: Introduction to Data Science at Santa Monica College (Fall 2026)
 Labs and Projects
 
-I am interested in ... looking for an entry level analyst role.
+I am interested in fashion and sports analytics looking for an entry level analyst role.
 
 *Tools Used: Pandas, seaborn, Google Colab, Kaggle, Python, scikit-learn, matplotlib, SQL, Jupyter NoteBook,
 
